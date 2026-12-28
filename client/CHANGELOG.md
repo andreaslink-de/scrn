@@ -5,6 +5,21 @@ format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-28
+
+Security update of the dependencies, no new features.
+
+### Security
+
+- `serde_json` 1.0.157: deeply nested JSON from a server could overflow
+  the stack (RUSTSEC-2026-0650), plus RUSTSEC-2026-0649 and
+  RUSTSEC-2026-0659.
+- `url` 2.5.9: stack overflow on nested `blob:` URLs (RUSTSEC-2026-0592).
+- `cookie` 0.18.4: nonces of private cookies could repeat after a fork
+  (RUSTSEC-2026-0594).
+- Linux: `zbus` 5.19.1 and 6.9.0: a D-Bus message with an unknown header
+  field could cut the client off from the bus (RUSTSEC-2026-0724).
+
 ## [0.3.0] - 2026-11-14
 
 Install this release by hand once; from here on the client updates
