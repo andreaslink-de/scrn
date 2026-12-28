@@ -18,6 +18,23 @@ image is uploaded to your own server and can be shared through a short link.
 > Wayland) and Windows 10/11; KDE Plasma, Sway and Hyprland are in
 > testing. macOS follows (see [docs/PLAN.md](docs/PLAN.md)).
 
+## Screenshots
+
+**Snap and crop:** the screen freezes, and you drag a rectangle around the
+area you want.
+
+![Selection overlay: the selected table is bright, the rest of the screen is dimmed](docs/images/client-select.png)
+
+**Redact and note:** blur sensitive details, highlight what matters and add
+arrows, then upload.
+
+![Editor with blurred e-mail addresses, a highlighted row and a red arrow](docs/images/client-editor.png)
+
+**Share:** the web gallery holds all your screenshots. Public ones have a
+short link to copy, private ones stay visible only to you.
+
+![Web gallery with two public screenshots and a private one](docs/images/web-gallery.png)
+
 ## Components
 
 - **Server** (`crates/scrn-server`): a Rust HTTP server (axum, SQLite) that runs in
