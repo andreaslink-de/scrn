@@ -6,6 +6,22 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-28
+
+Security update of the dependencies, no new features.
+
+### Security
+
+- `serde_json` 1.0.157: deeply nested JSON could overflow the stack
+  (RUSTSEC-2026-0650), plus RUSTSEC-2026-0649 and RUSTSEC-2026-0659.
+- `url` 2.5.9: stack overflow on nested `blob:` URLs (RUSTSEC-2026-0592).
+- `p521` 0.14.1: possible private key leak in the prehash signing API
+  (RUSTSEC-2026-0662).
+- `rsa` 0.10.0 through `webauthn-rs` 0.6.3: timing side channel in
+  private key operations (RUSTSEC-2023-0071).
+- SQLite through `sqlx` 0.9.1: stale memory when opening a crafted `-wal`
+  file (RUSTSEC-2026-0459).
+
 ## [0.4.0] - 2026-11-07
 
 ### Added
@@ -106,7 +122,8 @@ First release of the SCRN server.
 - Consistent backups while the server keeps running: a download in the
   administration, `scripts/backup.sh` and `scrn-server backup`.
 
-[Unreleased]: https://github.com/andreaslink-de/scrn/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/andreaslink-de/scrn/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/andreaslink-de/scrn/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/andreaslink-de/scrn/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/andreaslink-de/scrn/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/andreaslink-de/scrn/compare/v0.1.0...v0.2.0
